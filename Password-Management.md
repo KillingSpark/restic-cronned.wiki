@@ -9,4 +9,6 @@ Usage:
     rckeyutil del Service Username
     rckeyutil get Service Username
 
-Example: Set a password '1234' with reference to the example jobs: rckeyutil set restic-repo1 Apache 1234
+Example: Set a password '1234' with reference to the example jobs: 
+    
+    rckeyutil set restic-repo1 Apache 1234
