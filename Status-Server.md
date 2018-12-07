@@ -3,7 +3,7 @@ Restic-Cronned is able to start an Http-Server on a given port. This server expo
 
 You can use the rccommand tool to do these for you if you dont want to use curl
 
-* rccommands COMMAND JOBNAME Translates into /COMMAND?name=JOBNAME. If no name is needed it is ignored if given.
+* rc-commands COMMAND JOBNAME Translates into /COMMAND?name=JOBNAME. If no name is needed it is ignored if given.
 
 
 ## Commands ##
