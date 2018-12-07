@@ -5,10 +5,10 @@ The Parameters are directly mapping to the arguments of [zalando/go-keyring](htt
 
 Usage:
 
-    rckeyutil set Service Username key
-    rckeyutil del Service Username
-    rckeyutil get Service Username
+    rc-keyutil set Service Username key
+    rc-keyutil del Service Username
+    rc-keyutil get Service Username
 
 Example: Set a password '1234' with reference to the example jobs: 
     
-    rckeyutil set restic-repo1 Apache 1234
+    rc-keyutil set restic-repo1 Apache 1234
